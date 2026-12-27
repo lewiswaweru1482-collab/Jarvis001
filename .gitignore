@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+temp/
+*.tmp
+
+# Python cache
+.pytest_cache/
+
+# Operating System
+Thumbs.db
+.DS_Store
+
+# Database backups
+data/database/backups/
+
+# Environment variables
+.env

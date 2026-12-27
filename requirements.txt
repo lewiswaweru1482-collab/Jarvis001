@@ -1,0 +1,7 @@
+# Jarvis001 dependencies
+customtkinter
+pyttsx3
+SpeechRecognition
+psutil
+pyautogui
+requests
